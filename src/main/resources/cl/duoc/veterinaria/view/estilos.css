@@ -1,0 +1,125 @@
+.root {
+    -fx-background-color: #f1f5f9;
+    -fx-font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+/* Encabezado Celeste Agua */
+.header-panel {
+    -fx-background-color: linear-gradient(to right, #06b6d4, #22d3ee);
+    -fx-padding: 20 24 20 24;
+}
+
+.titulo-principal {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;
+}
+
+.subtitulo {
+    -fx-font-size: 13px;
+    -fx-text-fill: #ecfeff;
+}
+
+/* Tarjetas de Indicadores (Pacientes / Atenciones y Recaudación en grande) */
+.card-indicador {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 10;
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 10;
+    -fx-border-width: 1;
+    -fx-padding: 18 22 18 22;
+    -fx-effect: dropshadow(three-pass-box, rgba(15, 23, 42, 0.06), 8, 0, 0, 2);
+}
+
+.indicador-titulo {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #475569;
+}
+
+.indicador-valor {
+    -fx-font-size: 34px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0891b2;
+    -fx-padding: 4 0 0 0;
+}
+
+/* Botón Principal Grande (Mismo color Celeste Agua del encabezado) */
+.btn-primario {
+    -fx-background-color: linear-gradient(to right, #06b6d4, #0891b2);
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-padding: 11 22 11 22;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(6, 182, 212, 0.30), 6, 0, 0, 2);
+}
+
+.btn-primario:hover {
+    -fx-background-color: linear-gradient(to right, #0891b2, #0e7490);
+}
+
+/* Botones Secundarios (Ver Detalle, Editar, Buscar, Cancelar) */
+.btn-secundario {
+    -fx-background-color: #e2e8f0;
+    -fx-text-fill: #1e293b;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-padding: 10 16 10 16;
+    -fx-cursor: hand;
+}
+
+.btn-secundario:hover {
+    -fx-background-color: #cbd5e1;
+}
+
+/* Botón Eliminar en Rojo */
+.btn-peligro {
+    -fx-background-color: #ef4444;
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-padding: 10 16 10 16;
+    -fx-cursor: hand;
+}
+
+.btn-peligro:hover {
+    -fx-background-color: #dc2626;
+}
+
+/* Campos de texto y selectores */
+.text-field, .combo-box {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 7 10 7 10;
+    -fx-font-size: 13px;
+}
+
+.text-field:focused, .combo-box:focused {
+    -fx-border-color: #06b6d4;
+    -fx-border-width: 1.5;
+}
+
+/* Tabla de atenciones */
+.table-view {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+}
+
+.table-view .column-header {
+    -fx-background-color: #ecfeff;
+    -fx-border-color: #cffafe;
+    -fx-padding: 8 6 8 6;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #0e7490;
+    -fx-font-weight: bold;
+}

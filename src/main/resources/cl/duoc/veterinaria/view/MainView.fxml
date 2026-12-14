@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="cl.duoc.veterinaria.controller.MainController">
+
+    <top>
+        <VBox spacing="12">
+            <HBox alignment="CENTER_LEFT" styleClass="header-panel">
+                <VBox spacing="2">
+                    <Label text="Clínica Veterinaria Patitas Felices" styleClass="titulo-principal"/>
+                    <Label text="Sistema de Gestión de Atenciones Clínicas y Facturación" styleClass="subtitulo"/>
+                </VBox>
+            </HBox>
+
+            <HBox spacing="15">
+                <padding><Insets top="5" right="20" bottom="0" left="20"/></padding>
+                <VBox styleClass="card-indicador" HBox.hgrow="ALWAYS">
+                    <Label text="TOTAL ATENCIONES REGISTRADAS" styleClass="indicador-titulo"/>
+                    <Label fx:id="lblTotalAtenciones" text="0" styleClass="indicador-valor"/>
+                </VBox>
+                <VBox styleClass="card-indicador" HBox.hgrow="ALWAYS">
+                    <Label text="RECAUDACIÓN TOTAL ESTIMADA" styleClass="indicador-titulo"/>
+                    <Label fx:id="lblRecaudacionTotal" text="\$0" styleClass="indicador-valor"/>
+                </VBox>
+            </HBox>
+
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <padding><Insets top="5" right="20" bottom="5" left="20"/></padding>
+                <TextField fx:id="txtBuscar" promptText="Buscar por código, motivo, tutor o RUT..." prefWidth="320"/>
+                <ComboBox fx:id="cmbFiltroTipo" prefWidth="140"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Button text="+ Nueva Atención" onAction="#handleNuevaAtencion" styleClass="btn-primario"/>
+                <Button text="Ver Detalle" onAction="#handleVerDetalle" styleClass="btn-secundario"/>
+                <Button text="Editar" onAction="#handleEditarAtencion" styleClass="btn-secundario"/>
+                <Button text="Eliminar" onAction="#handleEliminarAtencion" styleClass="btn-peligro"/>
+            </HBox>
+        </VBox>
+    </top>
+
+    <center>
+        <VBox>
+            <padding><Insets top="10" right="20" bottom="20" left="20"/></padding>
+            <TableView fx:id="tablaAtenciones" VBox.vgrow="ALWAYS">
+                <columns>
+                    <TableColumn fx:id="colCodigo" text="Código" prefWidth="90"/>
+                    <TableColumn fx:id="colTipo" text="Especie" prefWidth="85"/>
+                    <TableColumn fx:id="colMotivo" text="Motivo de Atención" prefWidth="210"/>
+                    <TableColumn fx:id="colTutor" text="Tutor" prefWidth="170"/>
+                    <TableColumn fx:id="colRut" text="RUT Tutor" prefWidth="115"/>
+                    <TableColumn fx:id="colPeso" text="Peso" prefWidth="80"/>
+                    <TableColumn fx:id="colEstado" text="Estado" prefWidth="115"/>
+                    <TableColumn fx:id="colCosto" text="Total Facturado" prefWidth="120"/>
+                </columns>
+            </TableView>
+        </VBox>
+    </center>
+</BorderPane>
