@@ -30,7 +30,7 @@
 
             <HBox spacing="10" alignment="CENTER_LEFT">
                 <padding><Insets top="5" right="20" bottom="5" left="20"/></padding>
-                <TextField fx:id="txtBuscar" promptText="Buscar por código, motivo, tutor o RUT..." prefWidth="320"/>
+                <TextField fx:id="txtBuscar" promptText="Buscar por código, motivo, tutor o RUT..." prefWidth="280"/>
                 <ComboBox fx:id="cmbFiltroTipo" prefWidth="140"/>
                 <Region HBox.hgrow="ALWAYS"/>
                 <Button text="+ Nueva Atención" onAction="#handleNuevaAtencion" styleClass="btn-primario"/>
